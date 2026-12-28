@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TimeFlow</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_activities">Actividades</string>
+    <string name="nav_statistics">Estadísticas</string>
+    <string name="nav_settings">Configuración</string>
+    <string name="agenda_message">Tu semana va a aparecer acá.</string>
+    <string name="activities_message">El listado semanal va a aparecer acá.</string>
+    <string name="statistics_message">Las estadísticas van a aparecer acá.</string>
+    <string name="settings_message">Las opciones van a aparecer acá.</string>
+</resources>

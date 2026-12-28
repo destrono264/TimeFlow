@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 o anterior: sin reglas se copian todos los datos por defecto -->
+<full-backup-content />
